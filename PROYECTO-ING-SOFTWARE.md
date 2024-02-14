@@ -1,2 +1,2 @@
-[[Enunciado del proyecto |nameofwikipage]]
+# 
 
