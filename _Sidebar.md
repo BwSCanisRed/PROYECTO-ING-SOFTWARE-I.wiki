@@ -1,6 +1,8 @@
 #### Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
-* [Modelo Conceptual](Modelo-conceptual)
+* [Modelo Conceptual SAG](Modelo-conceptual)
+
+* [Modelo Conceptual JEN](Modelo-conceptual)
 ------------
 #### Análisis 
 * [Requerimientos](Requirimientos)
