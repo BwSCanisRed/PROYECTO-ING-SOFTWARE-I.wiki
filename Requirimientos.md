@@ -1,6 +1,6 @@
 ### Requerimientos proyecto citas medicas
 ***
-|          Código                |             Descripción       |       Rol         |               |
+|          Código                |             Descripción       |       Rol         |     Usuario Funcional          |
 |--------------------------------|-------------------------------|-------------------|---------------|
 |                                |                               |                   |               |
 |                                |                               |                   |               |
