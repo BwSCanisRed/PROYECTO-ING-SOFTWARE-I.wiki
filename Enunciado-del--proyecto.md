@@ -1,7 +1,3 @@
-## EMPRESA DE SALUD CITAS MÉDICAS
-***
-
-
 La EPS Nuestra Salud SAS, viene actualizándose en los últimos años y así mismo el número de afiliados ha crecido en un 23 % con respecto al año inmediatamente anterior.
 
 Teniendo en cuenta lo anterior ha adquirido en arriendo dos inmuebles, el primero ubicado en la parte centro oriente de la ciudad con una disponibilidad de 23 consultorios más un área administrativa, la segunda se ubica en la zona sur occidental con disponibilidad de 41 consultorios. Ambas ubicaciones tienen servicio de laboratorio clínico.
