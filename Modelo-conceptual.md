@@ -2,7 +2,7 @@
 ![modelo Conceptual SAG](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/c8e795e5-8fa4-4097-add7-2b35950eaeee)
 
 
-|          Código                |             Descripción       |       Rol         |  
+|          Código                |             Descripción       |       Observacion        |  
 |--------------------------------|-------------------------------|-------------------|
 | Afiliado | Persona vinculada a la EPS Nuestra Salud SAS con la capacidad de solicitar, cancelar y listar citas médicas. |  El estado del afiliado puede ser "vigente" o "no vigente", dependiendo de su situación actual en la EPS. |  
 | Médico| Profesional de la salud vinculado a la EPS con la responsabilidad de atender citas médicas y registrar observaciones sobre la atención.| El estado del médico puede ser "vinculado" o "no vinculado". |
