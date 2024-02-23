@@ -12,4 +12,4 @@
 | RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Vinni   | 
 | RQ-09 | El médico también debe autenticarse para ingresar, mientras esté vinculado a la EPS. | Medico | Vinni   |
 | RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor | Vinni   |
-|  |  |  |  |
+| RQ-11 | Permitir una nueva afiliación para prestar los servicios de la EPS | Afiliado | Vinni |
