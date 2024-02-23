@@ -1,1 +1,1 @@
-![Diagrama Clases - Proyecto Ing Sw](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/1dea9bd0-13a1-4af3-ab04-02f1f25b8767)
+![Diagrama Clases](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/e49d1ff4-66de-450b-b1e9-ec40ce047acb)
