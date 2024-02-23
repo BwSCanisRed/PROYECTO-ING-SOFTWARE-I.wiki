@@ -2,8 +2,8 @@
 ***
 |          Código                |             Descripción       |       Rol         |     Usuario Funcional          |
 |--------------------------------|-------------------------------|-------------------|---------------|
-| RQ-01 |Permitir a cualquier afiliado vigente el ingreso previa verificación |    Afiliado  |       Vinni      |
-| RQ-02 | El afiliado pueda solicitar una cita en cualquiera de las sedes, en los horarios disponibles.|    Afiliado  |       Vinni      |
+| RQ-01 |Permitir a cualquier afiliado vigente el ingreso previa verificación con su numero de identifiación y contraseña |    Afiliado  |       Vinni      |
+| RQ-02 | El afiliado pueda solicitar una cita en cualquiera de las sedes, en los horarios disponibles de 7am -5pm y Sabados hasta la 1pm .|    Afiliado  |       Vinni      |
 | RQ-03 | El sistema ha de sugerir el primer espacio de agenda disponible al afiliado |Afiliado | Vinni   |
 | RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Vinni   |
 | RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Vinni   |
