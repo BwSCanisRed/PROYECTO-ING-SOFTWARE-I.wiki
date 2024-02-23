@@ -8,7 +8,8 @@
 | RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Vinni   |
 | RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Vinni   |
 | RQ-06 | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita. Así mismo puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Vinni   |
-| RQ-07 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Vinni   | 
-| RQ-08 | El médico también debe autenticarse para ingresar, mientras esté vinculado a la EPS. | Medico | Vinni   |
-| RQ-09 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor | Vinni   |
+| RQ-07 | El afiliado puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Vinni   |
+| RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Vinni   | 
+| RQ-09 | El médico también debe autenticarse para ingresar, mientras esté vinculado a la EPS. | Medico | Vinni   |
+| RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor | Vinni   |
 |  |  |  |  |
