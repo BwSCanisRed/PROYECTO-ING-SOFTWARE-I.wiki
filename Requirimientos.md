@@ -2,14 +2,14 @@
 ***
 |          Código                |             Descripción       |       Rol         |     Usuario Funcional          |
 |--------------------------------|-------------------------------|-------------------|---------------|
-| RQ-01 |Permitir a cualquier afiliado vigente el ingreso previa verificación con su numero de identifiación y contraseña |    Afiliado  |       Vinni      |
-| RQ-02 | El afiliado pueda solicitar una cita en cualquiera de las sedes, en los horarios disponibles de 7am -5pm y Sabados hasta la 1pm .|    Afiliado  |       Vinni      |
-| RQ-03 | El sistema ha de sugerir el primer espacio de agenda disponible al afiliado |Afiliado | Vinni   |
-| RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Vinni   |
-| RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Vinni   |
-| RQ-06 | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita. | Afiliado  | Vinni   |
-| RQ-07 | El afiliado puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Vinni   |
-| RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Vinni   | 
-| RQ-09 | El médico también debe autenticarse para ingresar, mientras esté vinculado a la EPS. | Medico | Vinni   |
-| RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor | Vinni   |
-| RQ-11 | Permitir una nueva afiliación para prestar los servicios de la EPS | Afiliado | Vinni |
+| RQ-01 |Permitir a cualquier afiliado vigente el ingreso previa verificación con su numero de identifiación y contraseña |    Afiliado  |  Giovanni     |
+| RQ-02 | El afiliado pueda solicitar una cita en cualquiera de las sedes, en los horarios disponibles de 7am -5pm y Sabados hasta la 1pm .|    Afiliado  |     Giovanni     |
+| RQ-03 | El sistema ha de sugerir el primer espacio de agenda disponible al afiliado |Afiliado | Giovanni   |
+| RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Giovanni  |
+| RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Giovanni  |
+| RQ-06 | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita. | Afiliado  | Giovanni  |
+| RQ-07 | El afiliado puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Giovanni  |
+| RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Giovanni | 
+| RQ-09 | El médico también debe autenticarse para ingresar, mientras esté vinculado a la EPS. | Medico | Giovanni |
+| RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor |Giovanni  |
+| RQ-11 | Permitir una nueva afiliación para prestar los servicios de la EPS | Afiliado | Giovanni |
