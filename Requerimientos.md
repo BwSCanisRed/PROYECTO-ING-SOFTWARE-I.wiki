@@ -12,4 +12,4 @@
 | RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Giovanni | 
 | RQ-09 | El médico también debe autenticarse para ingresar  con numero de identificación y contraseña, mientras esté vinculado a la EPS, | Medico | Giovanni |
 | RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor |Giovanni  |
-| RQ-11 | Permitir una nueva afiliación con numero de identificación, nombre, edad, fecha de nacimiento, etc, para prestar los servicios de la EPS | Afiliado | Giovanni |
+| RQ-11 | Permitir una nueva afiliación con numero de identificación, nombre, apellido,  edad, fecha de nacimiento, para prestar los servicios de la EPS | Afiliado | Giovanni |
