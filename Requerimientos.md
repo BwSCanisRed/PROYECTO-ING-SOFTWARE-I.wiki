@@ -6,7 +6,7 @@
 | RQ-02 | El afiliado pueda solicitar una cita en cualquiera de las sedes, en los horarios disponibles de 7am - 8pm y Sábados hasta las 3pm .|    Afiliado  |     Giovanni     |
 | RQ-03 | El sistema ha de sugerir el primer espacio de agenda disponible al afiliado |Afiliado | Giovanni   |
 | RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Giovanni  |
-| RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Giovanni  |
+| RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación con la fecha y hora de la cita y se adicionará a la agenda del médico.  | Afiliado  | Giovanni  |
 | RQ-06 | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita. | Afiliado  | Giovanni  |
 | RQ-07 | El afiliado puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Giovanni  |
 | RQ-08 | El médico puede ingresar a su agenda y finalizar la atención médica realizada, registrando observaciones correspondientes, Si el paciente no se presenta, registrar en el sistema la novedad de inasistencia.| Medico | Giovanni | 
