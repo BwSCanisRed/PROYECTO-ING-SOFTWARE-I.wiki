@@ -9,7 +9,7 @@
 | RQ-05 | Al aceptar la cita se enviará un correo al afiliado de confirmación y se adicionará a la agenda del médico.  | Afiliado  | Giovanni  |
 | RQ-06 | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita. | Afiliado  | Giovanni  |
 | RQ-07 | El afiliado puede listar las citas programadas, canceladas, recibidas. | Afiliado  | Giovanni  |
-| RQ-08 | El médico puede ingresar a ver su agenda y finalizar la atención médica registrando observación. Si el paciente no se presenta, registrar en el sistema la novedad.| Medico | Giovanni | 
+| RQ-08 | El médico puede ingresar a su agenda y finalizar la atención médica realizada, registrando observaciones correspondientes, Si el paciente no se presenta, registrar en el sistema la novedad de inasistencia.| Medico | Giovanni | 
 | RQ-09 | El médico también debe autenticarse para ingresar  con numero de identificación y contraseña, mientras esté vinculado a la EPS. | Medico | Giovanni |
 | RQ-10 | Se espera un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor |Giovanni  |
 | RQ-11 | Permitir una nueva afiliación con numero de identificación, nombre, apellido,  edad, fecha de nacimiento, para prestar los servicios de la EPS | Afiliado | Giovanni |
