@@ -13,12 +13,12 @@
 
 |          Relaciones        |             Descripción            |
 |--------------------------------|-------------------------------|
-| Rol - Médico | Relaciona al medico con su rol, un rol puede tener muchos médicos  |
+| Rol - Médico | Relaciona al médico con su rol, un rol puede tener muchos médicos  |
 | Rol - Paciente / Afiliado | Relaciona al afiliado con su rol, un rol puede tener muchos pacientes o afiliados  |
 | Especialidad - Médico | Relaciona la posible especialidad que asumirá el médico, una especialidad puede tener muchos médicos  |
 | Médico - Consultorio | Relaciona el espacio dispuesto para las consultas y los médicos que las ocuparan, un consultorio pueden tener muchos médicos |
 | Médico - Sede | Relaciona las sedes dispuesta para prestar el servicio de salud con los médicos, una sede puede tener muchos médicos  |
-| Rol - Médico | Relaciona al medico con su rol, un rol puede tener muchos médicos  |
 | Paciente / Afiliado - Cita | Relaciona la cantidad de citas que puede tener un paciente, en este caso un paciente puede tener muchas citas  |
-| Médico - Cita | Relaciona la cantidad de citas a las que esta asociado un médico, un médico puede tener muchas citas para atender  |
-| Factura - Cita | Relaciona la cantidad de citas a las que esta asociada una factura, en este caso una cita solo puede tener una factura  |
+| Médico - Cita | Relaciona la cantidad de citas a las que está asociado un médico, un médico puede tener muchas citas para atender  |
+| Factura - Cita | Relaciona la cantidad de citas a las que está asociada una factura, en este caso una cita solo puede tener una factura  |
+| Consultorio - Sede | Relaciona las sedes con sus consultorios, una sede puede tener muchos consultorios  |
