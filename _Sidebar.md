@@ -5,6 +5,6 @@
 * [Modelo Conceptual JEN](Modelo-conceptual-JEN)
 ------------
 #### Análisis 
-* [Requerimientos](Requirimientos)
+* [Requerimientos](Requerimientos)
 * [Casos de Uso](Casos-de-Uso)
 
