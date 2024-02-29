@@ -8,6 +8,6 @@
 |   [CU6](CU6)    |   -------  |   ------- |
 |   [CU7](CU7)    |  ------- |  ------   |
 |   [CU8](CU8)    |   ------- |   -------  |
-|   [CU9](CU9)    |   ------- |   -------   |
+|   [CU9](CU9)    |   Autenticación de Médico |   Alta   |
 |   [CU10](CU10)    |   Generar Informe de Citas  |  Alta |
 |   [CU11](CU11)    |   Afiliación a la EPS |   Media  |
