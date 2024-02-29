@@ -1,5 +1,5 @@
 ***
-|       Campo         |             información      |   
+|       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
 |  Autor       |    Jennifer López - 29/02/2024  |
 |  Nombre        |    Solicitar cita médica |
