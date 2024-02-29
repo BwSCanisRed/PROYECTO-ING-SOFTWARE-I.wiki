@@ -2,7 +2,7 @@
 |       Campo         |             información      |   
 |--------------------------------|-------------------------------|
 |  Nombre        |    Autenticación de Médico  |
-|   Descripción     |     Permitir una nueva afiliación con numero de identificación, nombre, apellido, edad, fecha de nacimiento, para prestar los servicios de la EPS |
+|   Descripción     |      El médico también debe autenticarse para ingresar con numero de identificación y contraseña, mientras esté vinculado a la EPS. |
 |   Datos  salida        |   - Mensaje de Éxito o Mensaje de Error de Autenticación |
 |    Actor       |    Médico       |
 |    Requerimiento base |     N/A    |
