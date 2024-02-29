@@ -1,13 +1,19 @@
-|          Codigo       |             Nombre corto          |       Prioridad       |
+|          Código       |             Nombre corto          |       Prioridad       |
 |--------------------------------|-------------------------------|-------------------|
-|   [CU1](CU1)    |   ******  |   ******   |
-|   [CU2](CU2)    |   ******  |   ******   |
-|   [CU3](CU3)    |   ******  |   ******   |
-|   [CU4](CU4)    |   ******  |   ******   |
-|   [CU5](CU5)    |   ******  |   ******   |
-|   [CU6](CU6)    |   -------  |   ------- |
-|   [CU7](CU7)    |  Listar Citas Programadas, Canceladas y Recibidas | Alta  |
-|   [CU8](CU8)    |  Registro de Atención Médica y Novedad de Inasistencia |  Alta  |
-|   [CU9](CU9)    |   Autenticación de Médico |   Alta   |
-|   [CU10](CU10)    |   Generar Informe de Citas  |  Alta |
-|   [CU11](CU11)    |   Afiliación a la EPS |   Media  |
+|   [CU1](CU1)    |   Autenticar al afiliado vigente en el sistema |   Alta   |
+|   [CU2](CU2)    |   Ingresar al sistema  |   Alta   |
+|   [CU3](CU3)    |   Solicitar cita médica  |   Alta   |
+|   [CU4](CU4)    |   Sugerir la primera fecha de agenda disponible |   Media   |
+|   [CU5](CU5)    |   Consultar disponibilidad de citas médicas |   Media   |
+|   [CU6](CU6)    |   Agendar cita médica  |   Alta |
+|   [CU7](CU7)    |   Enviar correo electrónico de confirmación de cita  |   Media |
+|   [CU8](CU8)    |   Asignar cita programada al médico  |   Alta |
+|   [CU9](CU9)    |   Cancelar cita médica  |   Alta |
+|   [CU10](CU10)    |   Pagar cita médica  |   Baja |
+|   [CU11](CU11)    |  Listar Citas Programadas, Canceladas y Recibidas | Alta  |
+|   [CU12](CU12)    |  Registrar Atención Médica y Novedad de Inasistencia |  Alta  |
+|   [CU13](CU13)    |   Autenticar al médico en el sistema |   Alta   |
+|   [CU14](CU14)    |   Generar Informe de Citas  |  Alta |
+|   [CU15](CU15)    |   Permitir afiliación a la EPS |   Media  |
+|   [CU15](CU15)    |   Finalizar la atención médica realizada |   Media  |
+|   [CU15](CU15)    |   Visualizar agenda |   Media  |
