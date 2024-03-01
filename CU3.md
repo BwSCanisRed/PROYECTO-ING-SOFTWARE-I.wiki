@@ -24,9 +24,8 @@
 |       |  3. Se carga en la pantalla el nombre y la dirección de la sede                |  
 |  3. Hace clic sobre la sede que desea seleccionar     |                  |  
 |       |  4. Se consultan las fechas de citas disponibles de la sede seleccionada              |
-|       |  5. Se consulta en la BD los datos de las sedes disponibles                |
-|       |  6. El sistema sugerirá el primer espacio de agenda disponible al afiliado               |
-|  7. Hace clic sobre el horario de la cita que desea agendar    |                  |  
+|       |  5. El sistema sugerirá el primer espacio de agenda disponible al afiliado               |
+|  6. Hace clic sobre el horario de la cita que desea agendar    |                  |  
 
 ### Excepciones
 
