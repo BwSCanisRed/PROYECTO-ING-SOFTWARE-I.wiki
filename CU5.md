@@ -8,7 +8,7 @@
 |   Descripción     |  El afiliado puede consultar la disponibilidad de citas medicas de una determinada sede, ya sea realizando una búsqueda por datos del médico como el nombre o por fecha sugerida. |
 |   Datos de entrada       | sede_descripcion - sede_direccion - med_nombre   |
 |   Datos de salida        |  cit_fecha - cit_hora - med_nombre  |
-|    Actor       |          |
+|    Actor       |   Afiliado       |
 |    Requerimiento base |   RQ-04   |
 |    Precondiciones |  N/A  |
 |    Postcondiciones |     N/A    |
