@@ -22,7 +22,7 @@
 |  1. Hace clic sobre el botón Registrarse     |                  |  
 |      |   2. Se carga en pantalla los siguientes datos: numero de identificación, nombre, fecha de nacimiento , celular, dirección, correo, genero y contraseña             |  
 | 3. Llena el formulario con los datos básicos solicitados      |                 |
-| 4. Hacer clic sobre el botón Finalizar     |                 |
+| 4. Hace clic sobre el botón Finalizar     |                 |
 |       |   5. Se consulta la persistencia de los datos básicos           |  
 |      |  6. Se comparan los datos ingresados en el formulario con los datos de la persistencia                |  
 |       |  7.  Si coinciden, el sistema consulta el estado del afiliado           |
