@@ -6,7 +6,7 @@
 |  Autor       |    Jennifer López - 05/03/2024  |
 |  Nombre        |   Ingresar al sistema (afiliado) |
 |   Descripción  | Se debe permitir a cualquier afiliado vigente el ingreso al sistema, llenando a través de un formulario los datos solicitados, tales como tipo de identificación, número de identificación y contraseña  |
-|   Datos de entrada       |  pac_id - pac_contraseña  |
+|   Datos de entrada       |  pac_tipoid - pac_id - pac_contraseña  |
 |   Datos de salida        |  N/A  |
 |    Actor       |    Paciente / Afiliado       |
 |    Requerimiento base |   RQ-01   |
