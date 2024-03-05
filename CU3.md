@@ -28,6 +28,7 @@
 |       |  5. Se consultan las fechas de citas disponibles y el nombre del médico tratante de la sede seleccionada  |
 |       |  6. El sistema sugerirá el primer espacio de agenda disponible al afiliado  |
 |       |  7. Se carga en pantalla las fechas de citas disponibles y el nombre del médico  |
+|  8. Selecciona la opción de cita que desea     | |
 
 ### Excepciones
 
