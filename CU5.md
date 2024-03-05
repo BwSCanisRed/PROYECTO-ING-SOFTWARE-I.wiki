@@ -10,7 +10,7 @@
 |   Datos de salida        |  cit_fecha - cit_hora - med_nombre  |
 |    Actor       |   Afiliado       |
 |    Requerimiento base |   RQ-04   |
-|    Precondiciones |  N/A  |
+|    Precondiciones | El afiliado debe estar registrado y autenticado en el sistema |
 |    Postcondiciones |     N/A    |
 | Mockup | N/A |
 
