@@ -2,7 +2,7 @@
 ***
 |          Código                |             Descripción       |       Rol         |     Usuario Funcional          |
 |--------------------------------|-------------------------------|-------------------|---------------|
-| RQ-01 |Se debe permitir a cualquier afiliado vigente el ingreso al sistema llenando los datos solicitados, tales como número de identificación y contraseña |  Afiliado  |  Giovanni  |
+| RQ-01 |Se debe permitir a cualquier afiliado vigente el ingreso al sistema llenando a través de un formulario los datos solicitados, tales como número de identificación y contraseña |  Afiliado  |  Giovanni  |
 | RQ-02 | El afiliado pueda solicitar una cita en 1 de las 5 sedes, en los horarios disponibles de 7am - 8pm y Sábados hasta las 3pm .|    Afiliado  |     Giovanni     |
 | RQ-03 | El sistema ha de sugerir el primer espacio de agenda disponible al afiliado |Afiliado | Giovanni   |
 | RQ-04 | Consultar disponibilidad por datos del médico o por fecha sugerida.  | Afiliado  | Giovanni  |
