@@ -17,3 +17,4 @@
 |   [CU15](CU15)    |   Permitir afiliación a la EPS |   Media  |
 |   [CU16](CU16)    |   Finalizar la atención médica realizada |   Media  |
 |   [CU17](CU17)    |   Visualizar agenda |   Baja  |
+|   [CU18](CU18)    |   Verificar estado (vigencia) del afiliado |   Alta  |
