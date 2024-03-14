@@ -3,16 +3,16 @@
 ***
 |       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
-|  Autor       |    Jennifer López - 12/03/2024  |
+|  Autor       |    Jennifer López - 14/03/2024  |
 |  Nombre        |  Consultar disponibilidad de citas médicas   |
-|   Descripción     |  El afiliado puede consultar la disponibilidad de citas medicas de una determinada sede, realizando una búsqueda por datos del médico como el nombre, el sistema debe mostrar la sugerencia de la fecha, la hora de la cita y el nombre del médico disponibles |
-|   Datos de entrada       | nombre, dirección de la sede y nombre del médico   |
-|   Datos de salida        |  fecha, hora de la cita y nombre del médico  |
+|   Descripción     |  El afiliado puede consultar la disponibilidad de citas medicas de una determinada sede, realizando una búsqueda por datos del médico como el nombre o por una fecha en particular, el sistema debe mostrar la fecha, la hora de la cita y el nombre del médico disponible en los horarios Y/o el medico que el afiliado haya solicitado según sus preferencias |
+|   Datos de entrada       | Nombre y dirección de la sede, especialidad, fecha, hora de la cita y nombre del médico |
+|   Datos de salida        |  Fecha, hora de la cita y nombre del médico  |
 |    Actor       |   Afiliado       |
 |    Requerimiento base |   RQ-04   |
 |    Precondiciones | El afiliado debe estar registrado y autenticado en el sistema |
-|    Postcondiciones |     N/A    |
-| Mockup | N/A |
+|    Postcondiciones |     El afiliado visualiza si hay disponibilidad de citas en los horarios o con el nombre del médico de su preferencia    |
+| Mockup | [Consultar disponibilidad](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/721cb345-d111-4aa5-9bc4-cfa21dfa78d4)|
 
 ### Flujo
 
@@ -20,12 +20,15 @@
 |       Actor         |             Sistema      |   
 |--------------------------------|-------------------------------|
 |  1. Hace clic sobre el botón "Consultar disponibilidad"    |                  |  
-|      |  2. Se consulta en la BD el nombre de la sede, su dirección, las fechas disponibles y el nombre del médico          |  
-|      |  3. Se carga en pantalla los campos correspondientes al nombre de la sede, la dirección de la sede y el nombre del médico      |
-|4. De los campos anteriormente cargados por el sistema, el actor selecciona tanto la sede que desea y el medico |    |
-|       |   5. Se consulta en la BD las fechas disponibles    |  
-|      | 6. Se carga en pantalla la sugerencia de fechas disponibles relacionadas al nombre del médico seleccionado  |
-
+|       |  2. Se consulta en la BD los datos de las sedes disponibles                |
+|       |  3. Se carga en la pantalla el nombre y la dirección de la sede        |  
+|  4. Hace clic sobre la sede que desea seleccionar     |                  |  
+|       |  5. Se consulta la especialidad de la cita   |  
+|  5. Hace clic sobre la especialidad que desea seleccionar     |  
+|      |  6. Se consulta en la BD el nombre de la sede, su dirección, las fechas disponibles y el nombre del médico   |  
+| 7. Selecciona la fecha, hora y/o medico de la cita que desea solicitar      | |
+| 8. Hace clic sobre el botón "Consultar"        | |
+|       |  9. Se carga en pantalla los resultados de las citas disponibles según las preferencias del afiliado, en caso, de no haber disponibilidad se muestra el mensaje "No hay citas disponibles según las opciones seleccionadas"|
 
 ### Excepciones
 
