@@ -12,7 +12,7 @@
 |    Requerimiento base |   RQ-01   |
 |    Precondiciones |  CU1, El afiliado debe estar en estado (vigente) y haberse registrado previamente en el sistema  |
 |    Postcondiciones |     El afiliado tiene acceso al sistema para empezar a gestionar sus citas medicas    |
-| Mockup | [Ingresar al sistema](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/77584659-cf86-4cd9-b022-9f2269c25210)|
+| Mockup |[Ingresar al sistema](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/27bc6174-66e1-447c-a113-c0a7849d3f88)|
 
 ### Flujo
 
