@@ -12,7 +12,7 @@
 |    Requerimiento base |     RQ-02   |
 |    Precondiciones |  El afiliado debe estar registrado, para completar la solicitud de cita son necesarios los casos de uso CU4 y/o CU5 |
 |    Postcondiciones |     Se registrar la solicitud de cita para su posterior gestión de agendamiento    |
-|Mockup|[Solicitar cita c](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/51542484-cc74-40f8-88a0-78e8e96e3f00)|
+|Mockup|[Solicitar cita](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/51542484-cc74-40f8-88a0-78e8e96e3f00)|
 
 ### Flujo
 
