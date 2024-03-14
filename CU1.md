@@ -26,8 +26,8 @@
 |       |   5. Se consulta la persistencia de los datos básicos           |  
 |      |  6. Se comparan los datos ingresados en el formulario con los datos de la persistencia                |  
 |       |  7.  Si coinciden, el sistema consulta el estado del afiliado           |
-|       |  8. Si el estado es "vigente", aprueba el registro de usuario         |
-|      |  9. Se carga en pantalla un mensaje de "Registro satisfactorio" ó "No ha sido posible completar el registro" |  
+|       |  8. Si el estado es "vigente", aprueba el registro de usuario y se carga en pantalla el mensaje de "Registro satisfactorio"         |
+|      |  8.  Si el estado es "No vigente, no aprobará el registro y se carga en pantalla el mensaje "No ha sido posible completar el registro" |  
 
 ### Excepciones
 
