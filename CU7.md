@@ -5,14 +5,14 @@
 |--------------------------------|-------------------------------|
 |  Autor       |    Jennifer López - 05/03/2024  |
 |  Nombre        |  Enviar correo electrónico de confirmación de cita   |
-|   Descripción     | El sistema debe permitir agendar una cita medica con los siguientes campos: nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica. Al aceptar la cita se enviará un correo al afiliado de confirmación de la cita programada con los mismos datos anteriormente mencionados, dicha cita debe ser adicionada a la agenda del médico.  |
+|   Descripción     | Al aceptar la cita médica se enviará un correo al afiliado como confirmación del agendamiento de la cita programada con los mismos datos con los que se generó el agendamiento: nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica, dicha cita debe ser adicionada a la agenda del médico.  |
 |   Datos de entrada       |  N/A  |
-|   Datos de salida        |  sed_descripcion - sed_direccion - med_nombre - med_id - pac_nombre - pac_id - pac_telefono - pac_correo - cit_fecha - cit_hora - es_descripcion - fac_valor |
+|   Datos de salida        |  nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica |
 |    Actor       |    Afiliado      |
 |    Requerimiento base |   RQ-05   |
 |    Precondiciones |  El afiliado debe estar en el proceso de agendamiento de cita  |
-|    Postcondiciones |     N/A    |
-| Mockup | N/A |
+|    Postcondiciones |     Envío de confirmación de la cita programada al afiliado  |
+| Mockup |    |
 
 ### Flujo
 
@@ -27,5 +27,5 @@
 
 ***
 |       Paso       |             Solución      |   
-|--------------------------------|-------------------------------|
-|          |  |
+|--------|---------------|
+|   1. El correo ingresado al momento del registro del afiliado es erróneo o no existe, por lo tanto, no es posible enviar un correo de confirmación de cita       | El sistema debe verificar el correo al momento del registro del usuario |
