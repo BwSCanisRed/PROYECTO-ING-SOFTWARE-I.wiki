@@ -5,7 +5,7 @@
 |--------------------------------|-------------------------------|
 |  Autor       |    Jennifer López - 14/03/2024  |
 |  Nombre        |  Consultar disponibilidad de citas médicas   |
-|   Descripción     |  El afiliado puede consultar la disponibilidad de citas medicas de una determinada sede, realizando una búsqueda por datos del médico como el nombre o por una fecha en particular, el sistema debe mostrar la fecha, la hora de la cita y el nombre del médico disponible en los horarios Y/o el medico que el afiliado haya solicitado según sus preferencias |
+|   Descripción     |  El afiliado puede consultar la disponibilidad de citas medicas de una determinada sede, realizando una búsqueda por datos del médico como el nombre o por una fecha en particular, el sistema debe mostrar la fecha, la hora de la cita y el nombre del médico disponible en los horarios Y/o el medico que el afiliado haya solicitado según sus preferencias o permitiendo que el sistema le sugiera fechas disponibles |
 |   Datos de entrada       | Nombre y dirección de la sede, especialidad, fecha, hora de la cita y nombre del médico |
 |   Datos de salida        |  Fecha, hora de la cita y nombre del médico  |
 |    Actor       |   Afiliado       |
@@ -26,9 +26,10 @@
 |       |  5. Se consulta la especialidad de la cita   |  
 |  5. Hace clic sobre la especialidad que desea seleccionar     |  
 |      |  6. Se consulta en la BD el nombre de la sede, su dirección, las fechas disponibles y el nombre del médico   |  
-| 7. Selecciona la fecha, hora y/o medico de la cita que desea solicitar      | |
-| 8. Hace clic sobre el botón "Consultar"        | |
+| 8. Si hace clic sobre el botón "Consultar", debe Selecciona la fecha, hora y/o medico de la cita que desea solicitar       | |
+| 8. Si hace clic sobre el botón "Sugerir fechas disponibles", no es necesario seleccionar los datos de fecha, hora y nombre del medico   | |
 |       |  9. Se carga en pantalla los resultados de las citas disponibles según las preferencias del afiliado, en caso, de no haber disponibilidad se muestra el mensaje "No hay citas disponibles según las opciones seleccionadas"|
+|       |  9. De ser por fecha sugerida, se carga en pantalla los resultados de las citas disponibles , en caso, de no haber disponibilidad se muestra el mensaje "No hay citas disponibles"|
 
 ### Excepciones
 
