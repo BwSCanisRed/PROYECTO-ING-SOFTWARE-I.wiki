@@ -5,14 +5,14 @@
 |--------------------------------|-------------------------------|
 |  Autor       |    Jennifer López - 12/03/2024  |
 |  Nombre        |  Cancelar cita médica   |
-|   Descripción     | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita.  |
-|   Datos de entrada       |  N/A  |
+|   Descripción     | El afiliado puede cancelar la cita con 24 horas de anticipación, de lo contrario ha de pagar la cita, para que el sistema identifique que cita debe ser cancelada, el afiliado debe seleccionar la fecha y la hora de la cita programada y/o el nombre del médico |
+|   Datos de entrada       |  fecha y hora de la cita, nombre del médico |
 |   Datos de salida        |  nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica  |
 |    Actor       |   Afiliado       |
 |    Requerimiento base |   RQ-06   |
 |    Precondiciones |  Cancelar la cita antes de 24 horas   |
 |    Postcondiciones |     la cita médica es cancelada     |
-| Mockup | N/A |
+| Mockup |  |
 
 ### Flujo
 
