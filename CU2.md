@@ -5,27 +5,27 @@
 |--------------------------------|-------------------------------|
 |  Autor       |    Jennifer López - 05/03/2024  |
 |  Nombre        |   Ingresar al sistema (afiliado) |
-|   Descripción  | Se debe permitir a cualquier afiliado vigente el ingreso al sistema, llenando a través de un formulario los datos solicitados, tales como tipo de identificación, número de identificación y contraseña  |
-|   Datos de entrada       |  pac_tipoid - pac_id - pac_contraseña  |
-|   Datos de salida        |  N/A  |
+|   Descripción  | Se debe permitir a cualquier afiliado vigente el ingreso al sistema, llenando los siguientes datos tales como tipo de identificación, número de identificación y contraseña, una vez se valida que los datos ingresados son correctos se despliega la interfaz de usuario correspondiente al rol "Afiliado" |
+|   Datos de entrada       |  Tipo, número de identificación y contraseña  |
+|   Datos de salida        |  Mensaje de Bienvenida  |
 |    Actor       |    Paciente / Afiliado       |
 |    Requerimiento base |   RQ-01   |
-|    Precondiciones |  El afiliado debe estar en estado (vigente) y registrado en el sistema  |
-|    Postcondiciones |     N/A    |
-| Mockup | N/A |
+|    Precondiciones |  CU1, El afiliado debe estar en estado (vigente) y haberse registrado previamente en el sistema  |
+|    Postcondiciones |     El afiliado tiene acceso al sistema para empezar a gestionar sus citas medicas    |
+| Mockup | [Ingresar al sistema](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/77584659-cf86-4cd9-b022-9f2269c25210)|
 
 ### Flujo
 
 ***
 |       Actor         |             Sistema      |   
 |--------------------------------|-------------------------------|
-| 1. Hace clic sobre el botón "Ingresar"     |                  |  
-|  |  2. Se carga en pantalla los campos tipo y numero de identificación, contraseña |  
-| 3. Llena los datos correspondientes     |                 |
+| 1. Hace clic sobre el botón "Iniciar sesión"     |                  |  
+|  |  2. Se carga en pantalla los campos tipo, número de identificación y contraseña |  
+| 3. Llena los datos correspondientes al tipo, número de identificación y contraseña solicitados   |                 |
 | 4. Da clic en "Ingresar"    |                 |
-|       |  5. Se consulta la BD    |  
-|      |   6. Se le asigna el rol "Afiliado"            |
-|   |   7. Se carga en pantalla la interfaz de usuario con el rol "Afiliado" |    
+|       |  5. Se consulta la BD la coincidencia de los datos ingresados con la BD  |  
+|      |   6. Si coinciden los datos, Se le asigna el rol, en este caso el rol es "Afiliado"  |
+|   |   7. Se carga en pantalla un mensaje de Bienvenida y la interfaz de usuario correspondiente al rol "Afiliado" |    
 
 ### Excepciones
 
