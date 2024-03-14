@@ -3,16 +3,16 @@
 ***
 |       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
-|  Autor       |    Jennifer López - 05/03/2024  |
+|  Autor       |    Jennifer López - 12/03/2024  |
 |  Nombre        |  Agendar cita médica |
-|   Descripción     |  El sistema debe permitir agendar una cita medica con los siguientes campos: nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica. Al aceptar la cita se enviará un correo al afiliado de confirmación de la cita programada con los mismos datos anteriormente mencionados, dicha cita debe ser adicionada a la agenda del médico. |
+|   Descripción     |  El sistema debe permitir agendar una cita medica con los siguientes datos: nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica. Al aceptar la cita se enviará un correo al afiliado de confirmación de la cita programada con los mismos datos anteriormente mencionados, dicha cita debe ser adicionada a la agenda del médico. |
 |   Datos de entrada       |  N/A   |
-|   Datos de salida        |  sed_descripcion - sed_direccion - med_nombre - med_id - pac_nombre - pac_id - pac_telefono - pac_correo - cit_fecha - cit_hora - es_descripcion - fac_valor |
+|   Datos de salida        |  nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica |
 |    Actor       |    Afiliado      |
 |    Requerimiento base |  RQ-05  |
 |    Precondiciones | El afiliado debe estar activo en un proceso de solicitud de cita médica   |
-|    Postcondiciones |     N/A    |
-| Mockup | N/A |
+|    Postcondiciones |     La cita es agendada y se envía correo de confirmación al afiliado   |
+| Mockup |     |
 
 ### Flujo
 
@@ -29,5 +29,5 @@
 
 ***
 |       Paso       |             Solución      |   
-|--------------------------------|-------------------------------|
-|          |  |
+|------|-------------------------------|
+|  1. Otro afiliado puede haber agendado la misma cita antes de que está se culminará, perdiendo así el agendamiento      | Mensaje "Lo sentimos, está cita ya no está disponible" |
