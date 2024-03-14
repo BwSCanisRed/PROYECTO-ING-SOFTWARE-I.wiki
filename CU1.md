@@ -3,16 +3,16 @@
 ***
 |       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
-|  Autor       |    Jennifer López - 05/03/2024  |
-|  Nombre        |    Registrar al afiliado vigente en el sistema |
-|   Descripción     |  Se debe permitir a cualquier afiliado el registro al sistema  con datos como: (numero de identificación, nombre, fecha de nacimiento , celular, dirección, correo, genero y contraseña) si y solo si, este se encuentra vigente en el sistema de lo contrario no podrá ser registrado  |
-|   Datos de entrada       |  pac_nombre - pac_id - pac_celular - pac_dirección - pac_fechanac - pac_correo - pac_genero - pac_contraseña  |
-|   Datos de salida        |  N/A  |
-|    Actor       |      Paciente / Afiliado     |
-|    Requerimiento base |    RQ-12   |
-|    Precondiciones |  El afiliado debe estar en estado "vigente"  |
-|    Postcondiciones |     N/A    |
-| Mockup | N/A |
+| Autor       |    Jennifer López - 14/03/2024  |
+| Nombre        |    Registrar al afiliado vigente en el sistema |
+| Descripción     |  Se debe permitir a cualquier afiliado el registro al sistema  con los siguientes datos: tipo y número de identificación, nombre, fecha de nacimiento, celular, dirección, correo, genero del afiliado y contraseña, si y solo si, este se encuentra vigente en el sistema de lo contrario no podrá ser registrado. La verificación del estado del paciente (vigente o no vigente) se realizará una vez el afiliado haya enviado el formulario de registro con los datos completamente llenos |
+| Datos de entrada |  tipo y número de identificación, nombre, fecha de nacimiento, celular, dirección, correo, genero del afiliado y contraseña para generar la autenticación de usuario  |
+| Datos de salida    | Se mostrará un Mensaje "El registro ha sido exitoso", en caso de que el estado sea "No vigente" se mostrará el siguiente mensaje "No ha sido posible completar el registro"|
+| Actor  |      Paciente / Afiliado     |
+| Requerimiento base |    RQ-12   |
+| Precondiciones |  El estado del afiliado debe ser "vigente"  |
+| Postcondiciones | Después de que el afiliado complete el registro y este sea satisfactorio, su información básica será guardada en el sistema  |
+| Mockup |[Registrar afiliado](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/b9207d19-5f83-4022-849b-f3b5046767d8)|
 
 ### Flujo
 
@@ -20,14 +20,14 @@
 |       Actor         |             Sistema      |   
 |--------------------------------|-------------------------------|
 |  1. Hace clic sobre el botón Registrarse     |                  |  
-|      |   2. Se carga en pantalla los siguientes datos: numero de identificación, nombre, fecha de nacimiento , celular, dirección, correo, genero y contraseña             |  
-| 3. Llena el formulario con los datos básicos solicitados      |                 |
+|      |   2. Se carga en pantalla los siguientes datos: tipo y número de identificación, fecha de nacimiento , nombre,  celular, dirección, correo, genero y contraseña             |  
+| 3. Llena el formulario con los datos básicos cargados en pantalla anteriormente     |                 |
 | 4. Hace clic sobre el botón Finalizar     |                 |
 |       |   5. Se consulta la persistencia de los datos básicos           |  
 |      |  6. Se comparan los datos ingresados en el formulario con los datos de la persistencia                |  
 |       |  7.  Si coinciden, el sistema consulta el estado del afiliado           |
 |       |  8. Si el estado es "vigente", aprueba el registro de usuario         |
-|      |  9. Se carga en pantalla un mensaje de "Registro satisfactorio"  |  
+|      |  9. Se carga en pantalla un mensaje de "Registro satisfactorio" ó "No ha sido posible completar el registro" |  
 
 ### Excepciones
 
