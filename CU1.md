@@ -12,7 +12,7 @@
 | Requerimiento base |    RQ-12   |
 | Precondiciones |  El estado del afiliado debe ser "vigente"  |
 | Postcondiciones | Después de que el afiliado complete el registro y este sea satisfactorio, su información básica será guardada en el sistema  |
-| Mockup |[Registrar afiliado](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/b9207d19-5f83-4022-849b-f3b5046767d8)|
+| Mockup |[Registrar Afiliado](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/8f497931-f20f-4160-b533-8db51d088c4b)|
 
 ### Flujo
 
