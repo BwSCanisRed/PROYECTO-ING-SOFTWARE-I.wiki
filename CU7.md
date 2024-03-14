@@ -3,7 +3,7 @@
 ***
 |       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
-|  Autor       |    Jennifer López - 05/03/2024  |
+|  Autor       |    Jennifer López - 12/03/2024  |
 |  Nombre        |  Enviar correo electrónico de confirmación de cita   |
 |   Descripción     | Al aceptar la cita médica se enviará un correo al afiliado como confirmación del agendamiento de la cita programada con los mismos datos con los que se generó el agendamiento: nombre y dirección de la sede, nombre y número de identificación del médico, nombre, número de identificación, teléfono y correo del afiliado, fecha, hora, especialidad y valor de la factura de la cita médica, dicha cita debe ser adicionada a la agenda del médico.  |
 |   Datos de entrada       |  N/A  |
