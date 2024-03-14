@@ -3,7 +3,7 @@
 ***
 |       Campo         |             Información      |   
 |--------------------------------|-------------------------------|
-|  Autor       |    Jennifer López - 05/03/2024  |
+|  Autor       |    Jennifer López - 14/03/2024  |
 |  Nombre        |   Ingresar al sistema (afiliado) |
 |   Descripción  | Se debe permitir a cualquier afiliado vigente el ingreso al sistema, llenando los siguientes datos tales como tipo de identificación, número de identificación y contraseña, una vez se valida que los datos ingresados son correctos se despliega la interfaz de usuario correspondiente al rol "Afiliado" |
 |   Datos de entrada       |  Tipo, número de identificación y contraseña  |
