@@ -11,7 +11,7 @@
 |    Actor       |   Afiliado       |
 |    Requerimiento base |   RQ-04   |
 |    Precondiciones | El afiliado debe estar registrado y autenticado en el sistema |
-|    Postcondiciones |     El afiliado visualiza si hay disponibilidad de citas en los horarios o con el nombre del médico de su preferencia    |
+|    Postcondiciones |     El afiliado visualiza si hay disponibilidad de citas con los horarios y el nombre del médico de su preferencia o con la opción de fechas sugeridas   |
 | Mockup |[Consultar disponibilidad](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/16e9edf0-8b5d-4afe-847e-acd907041eb8)|
 
 ### Flujo
