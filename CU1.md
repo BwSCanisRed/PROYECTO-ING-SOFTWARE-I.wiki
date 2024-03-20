@@ -8,7 +8,7 @@
 | Descripción     |  Se debe permitir a cualquier usuario el registro al sistema  con los siguientes datos: tipo y número de identificación, nombre, fecha de nacimiento, celular, dirección, correo, genero del usuario y contraseña, si y solo si, este se encuentra vigente en el sistema de lo contrario no podrá ser registrado. La verificación del estado del usuario (vigente o no vigente) se realizará una vez este haya enviado el formulario de registro con los datos completamente llenos |
 | Datos de entrada |  Tipo y número de identificación, nombre, fecha de nacimiento, celular, dirección, correo, genero y una contraseña valida para generar la autenticación de usuario  |
 | Datos de salida    | Se mostrará un Mensaje "El registro ha sido exitoso", en caso de que el estado sea "No vigente" se mostrará el siguiente mensaje "No ha sido posible completar el registro"|
-| Actor  |      Paciente / Afiliado  - Médico - Administrador   |
+| Actor  |      Paciente / Afiliado  - Médico - Consultor   |
 | Requerimiento base |    RQ-12   |
 | Precondiciones |  El estado del usuario debe ser "vigente"  |
 | Postcondiciones | Después de que el usuario complete el registro y este sea satisfactorio, su información básica será guardada en el sistema  |
