@@ -1,6 +1,6 @@
 |          Código       |             Nombre corto          |       Prioridad       |
 |--------------------------------|-------------------------------|-------------------|
-|   [CU1](CU1)    |   Registrar al usuario (Afiliado, Médico, Consultor) vigente en el sistema |   Alta   |
+|   [CU1](CU1)    |   Registrarse en el sistema |   Alta   |
 |   [CU2](CU2)    |   Ingresar al sistema (Afiliado, Médico, Consultor)  |   Alta   |
 |   [CU3](CU3)    |   Solicitar cita médica  |   Alta   |
 |   [CU4](CU4)    |   Sugerir la primera fecha de agenda disponible |   Media   |
