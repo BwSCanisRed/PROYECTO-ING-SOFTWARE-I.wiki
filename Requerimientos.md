@@ -1,4 +1,4 @@
-### Requerimientos proyecto citas medicas
+### Requerimientos - Proyecto Gestión de citas médicas
 ***
 |          Código                |             Descripción       |       Rol         |     Usuario Funcional          |
 |--------------------------------|-------------------------------|-------------------|---------------|
