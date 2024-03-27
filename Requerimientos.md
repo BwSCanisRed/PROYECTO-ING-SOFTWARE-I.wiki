@@ -13,3 +13,8 @@
 | RQ-09 | Se espera generar informes relacionados a las citas médicas, como un informe para conocer el número de citas canceladas por sede, la sede que más pacientes atiende, el médico con más citas efectivas. | Consultor |Giovanni  |
 | RQ-10 | El sistema debe permitir que el afiliado pueda solicitar una afiliación a la EPS con los siguientes datos: número de identificación, nombre, apellido, edad, fecha de nacimiento, una vez completada la afiliación podrá acceder a los servicios que presta la EPS | Afiliado | Giovanni |
 | RQ-11 | Se debe permitir a cualquier usuario el registro al sistema  con los siguientes datos: nombre, numero de identificación, celular, dirección, fecha de nacimiento, genero y contraseña, si y solo si, este se encuentra vigente en el sistema de lo contrario no podrá ser registrado | Afiliado - Medico - Consultor | Giovanni |
+
+### Acta final de aceptación de requerimientos
+
+[Acta de Requerimientos.docx.pdf](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/files/14779533/Acta.de.Requerimientos.Grupo.10.docx.pdf)
+
