@@ -11,7 +11,7 @@
 * [Casos de Uso](Casos-de-Uso)
 ------------
 #### Diseño
-* [Estilo de Trabajo] (Estilo-trabajo)
+* [Estilo de Trabajo](Estilo-trabajo)
 * [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 * [Diagrama de clases ](Diagrama-de-clases)
 * [Diagrama de secuencia](Diagrama-de-secuencia)
