@@ -3,7 +3,7 @@
 
 ![image](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/21f54350-2dbf-4069-8030-067d55c6aab7)
 
-Creación del Repositorio en GitLab:
+###Creación del Repositorio en GitLab:
 
 Santiago Aguirre crea un nuevo repositorio en GitLab y establece las configuraciones iniciales, como el nombre del proyecto, la descripción, etc.
 
