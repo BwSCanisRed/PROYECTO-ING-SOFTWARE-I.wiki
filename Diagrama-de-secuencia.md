@@ -1,4 +1,4 @@
-Registro y Autenticación
+### Registro y Autenticación
 
 ***
 
