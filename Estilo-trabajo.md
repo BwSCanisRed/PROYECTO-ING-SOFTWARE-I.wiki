@@ -1,7 +1,7 @@
 
 ### Estilo de trabajo
 
-![image](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/283df861-215b-4e49-98a8-5333e5db19d5)
+![image](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/21f54350-2dbf-4069-8030-067d55c6aab7)
 
 Creación del Repositorio en GitLab:
 
