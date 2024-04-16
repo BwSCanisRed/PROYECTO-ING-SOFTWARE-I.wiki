@@ -1,7 +1,7 @@
 
 ***
+![Modelo entidad-relacion](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/e01c419e-8fce-474c-b8f7-ee20ea48acdf)
 
-![Modelo ER](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/a2752925-b9dc-42c3-81c0-13f9ddc01e29)
 
 ***
 
