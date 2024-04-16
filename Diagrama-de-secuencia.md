@@ -1,4 +1,4 @@
-### Diagrama de secuencia Registro y Autenticación
+Registro y Autenticación
 
 ***
 
