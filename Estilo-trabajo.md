@@ -1,6 +1,8 @@
 
 ### Estilo de trabajo
 
+![image](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/283df861-215b-4e49-98a8-5333e5db19d5)
+
 Creación del Repositorio en GitLab:
 
 Santiago Aguirre crea un nuevo repositorio en GitLab y establece las configuraciones iniciales, como el nombre del proyecto, la descripción, etc.
