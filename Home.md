@@ -6,13 +6,13 @@
 |   Jennifer López Vanegas       |   jlopezv6@ucentral.edu.co    |   Desarrollador   |
 |   Giovanni                     | vinni9@gmail.com              | Supervisor        |
 
-###Estilo de trabajo
+### Estilo de trabajo
 
 Creación del Repositorio en GitLab:
 
 Santiago Aguirre crea un nuevo repositorio en GitLab y establece las configuraciones iniciales, como el nombre del proyecto, la descripción, etc.
 
-###Configuración de Permisos:
+### Configuración de Permisos:
 
 Santiago Aguirre otorga a Jennifer López los permisos adecuados para contribuir al proyecto. Esto se puede hacer asignándola como colaboradora o configurando roles específicos según las necesidades del proyecto.
 ###División de Tareas:
