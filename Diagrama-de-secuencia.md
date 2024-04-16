@@ -2,7 +2,8 @@
 
 ***
 
-![Diagrama Secuencia - Registro y Autenticación](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/078a246b-c9eb-4d8a-97b2-3342d6db41ac)
+![Diagrama Secuencia - Registro y Autenticación](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/cba4ab6e-d630-4568-8f33-51f201df0938)
+
 
 ### Agendar cita
 
