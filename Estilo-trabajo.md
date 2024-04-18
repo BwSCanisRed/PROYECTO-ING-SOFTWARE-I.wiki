@@ -1,8 +1,7 @@
 
 ### Estilo de trabajo
 
-![GitFlow](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/e3230a18-3a08-40c1-ba63-5a5deab6dc73)
-
+![gitflow-1](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/9bcfeebc-4449-4c26-9864-c67b397b65b1)
 
 ### Creación del Repositorio en GitFlow:
 
