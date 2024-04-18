@@ -12,7 +12,7 @@
 |   [CU10](CU10)    |   Pagar cita médica  |   Baja |
 |   [CU11](CU11)    |  Listar Citas Programadas, Canceladas y Recibidas | Alta  |
 |   [CU12](CU12)    |  Registrar Atención Médica y Novedad de Inasistencia |  Alta  |
-|   [CU14](CU14)    |   Generar Informe de Citas  |  Alta |
-|   [CU15](CU15)    |   Solicitar afiliación a la EPS |   Media  |
-|   [CU16](CU16)    |   Finalizar la atención médica realizada |   Media  |
-|   [CU17](CU17)    |   Visualizar agenda |   Baja  |
+|   [CU20](CU13)    |   Generar Informe de Citas  |  Alta |
+|   [CU15](CU14)    |   Solicitar afiliación a la EPS |   Media  |
+|   [CU16](CU15)    |   Finalizar la atención médica realizada |   Media  |
+|   [CU17](CU16)    |   Visualizar agenda |   Baja  |
