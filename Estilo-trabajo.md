@@ -29,7 +29,7 @@ Jennifer López revisará los cambios propuestos por Santiago Aguirre mediante s
 
 ### Seguimiento del Progreso:
 
-Jennifer López utilizará las herramientas proporcionadas por GitLab Flow, como tableros Kanban, para realizar un seguimiento del progreso del proyecto, asignar tareas y gestionar hitos.
+Jennifer López utilizará las herramientas proporcionadas por GitFlow, como tableros Kanban, para realizar un seguimiento del progreso del proyecto, asignar tareas y gestionar hitos.
 ### Comunicación y Colaboración:
 
-Como antes, es importante mantener una comunicación fluida entre Jennifer López y Santiago Aguirre utilizando funciones de GitLab Flow como comentarios en solicitudes de extracción, problemas (issues) y etiquetas.
+Como antes, es importante mantener una comunicación fluida entre Jennifer López y Santiago Aguirre utilizando funciones de GitFlow como comentarios en solicitudes de extracción, problemas (issues) y etiquetas.
