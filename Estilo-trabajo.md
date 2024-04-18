@@ -1,11 +1,12 @@
 
 ### Estilo de trabajo
 
-![image](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/159402863/21f54350-2dbf-4069-8030-067d55c6aab7)
+![GitFlow](https://github.com/BwSCanisRed/PROYECTO-ING-SOFTWARE-I/assets/149101372/e3230a18-3a08-40c1-ba63-5a5deab6dc73)
 
-### Creación del Repositorio en GitLab:
 
-Santiago Aguirre crea un nuevo repositorio en GitLab y establece las configuraciones iniciales, como el nombre del proyecto, la descripción, etc.
+### Creación del Repositorio en GitFlow:
+
+Santiago Aguirre crea un nuevo repositorio en GitFlow y establece las configuraciones iniciales, como el nombre del proyecto, la descripción, etc.
 
 ### Configuración de Permisos:
 
