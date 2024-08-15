@@ -12,7 +12,6 @@
 ------------
 #### Diseño
 * [Estilo de Trabajo](Estilo-trabajo)
-* [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 * [Diagrama de clases ](Diagrama-de-clases)
 * [Diagrama de secuencia](Diagrama-de-secuencia)
 * [Diagrama Modelo-Entidad relación](Diagrama-Modelo-Entidad-relación)
